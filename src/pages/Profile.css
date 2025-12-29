@@ -1,0 +1,43 @@
+.profile-wrapper {
+  display: flex;
+  gap: 40px;
+}
+
+.profile-card {
+  width: 420px;
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
+}
+
+.profile-card h2 {
+  margin-bottom: 6px;
+}
+
+.profile-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+}
+
+.skills span {
+  display: inline-block;
+  background: #e0e7ff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-right: 8px;
+  margin-top: 8px;
+}
+
+.save-btn {
+  margin-top: 16px;
+  width: 100%;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+}
